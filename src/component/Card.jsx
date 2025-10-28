@@ -16,13 +16,15 @@ const [data, setData] = useState([]);
     axios
       .get("https://jsonplaceholder.typicode.com/posts")
       .then((res) => {
-        setData(res.data.slice(0, 15));
+        setData(res.data.slice(0, 8));
         console.log(res.data);
       })
-      .catch((err) => {
-        console.error("Error fetching data", err);
+      .catch((error) => {
+        console.error("Error fetching data", error);
       });
   }, []);
+
+  
 
   return (
     <div

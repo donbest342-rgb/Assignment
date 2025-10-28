@@ -6,6 +6,7 @@ import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
 import IconButton from '@mui/material/IconButton';
 import MenuIcon from '@mui/icons-material/Menu';
+import { Link } from 'react-router-dom';
 
 export default function ButtonAppBar() {
   return (
@@ -22,9 +23,23 @@ export default function ButtonAppBar() {
             <MenuIcon />
           </IconButton>
           <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-            CARD Work
+           <Link to='/'>Home Page</Link> 
           </Typography>
-          <Button color="inherit">Done</Button>
+          <Button color="inherit"> <Link to='/login' style={{
+                color: "#ffffffff",
+                fontWeight: 600,
+                textDecoration: "none",
+              }}>Login</Link> </Button>
+          <Button color="inherit"> <Link to='/register' style={{
+                color: "#ffffffff",
+                fontWeight: 600,
+                textDecoration: "none",
+              }}>Register</Link> </Button>         
+               <Button color="inherit"> <Link to='/users' style={{
+                color: "#ffffffff",
+                fontWeight: 600,
+                textDecoration: "none",
+              }}>Users</Link> </Button>
         </Toolbar>
       </AppBar>
     </Box>
